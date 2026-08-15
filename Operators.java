@@ -20,6 +20,8 @@ public class Operators {
         // Increment
         a++;
         System.out.println(a);
+        ++a;
+        System.out.println(a);
 
         // Decrement
         b--;
